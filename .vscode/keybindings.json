@@ -1,0 +1,8 @@
+[
+  {
+    "key": "shift+enter",
+    "command": "workbench.action.tasks.runTask",
+    "args": "Build and Run",
+    "when": "editorTextFocus"
+  }
+]
